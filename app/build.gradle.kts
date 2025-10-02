@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.Ghost.jc980665drinks"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.Ghost.jc980665drinks"
